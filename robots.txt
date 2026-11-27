@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://werty573.github.io/rio-claro-construction/sitemap.xml
